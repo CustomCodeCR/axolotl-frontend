@@ -1,9 +1,11 @@
 <script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+import AppBaseLayout from '@/components/AppBaseLayout.vue';
 </script>
 
 <template>
-  <main>
-    <TheWelcome />
-  </main>
+  <AppBaseLayout>
+    <section>
+      <h1>Content goes here!</h1>
+    </section>
+  </AppBaseLayout>
 </template>
