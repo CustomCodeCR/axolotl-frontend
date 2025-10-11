@@ -2,6 +2,7 @@
 //Imports
 import Table from '@/components/UI/Table.vue'
 import Card from '@/components/UI/Card.vue'
+import SearchBar from '@/components/UI/SearchBar.vue'
 
 type Row = Record<string, any>;
 
@@ -27,12 +28,18 @@ const columns = [
 
 ];
 
+const handleSearch = async (filters: { numFilter: number; textFilter: string }) => {
+  console.log('Searching with:', filters)
+  // rq to backend end...g...here
+}
+
 </script>
 
 
 <template>
     <section>
         <Card class="p-6">
+            <SearchBar @search="handleSearch" />
             <Table :columns="columns" :rows="rows" />
         </Card>
     </section>
