@@ -20,7 +20,7 @@ const props = defineProps<{
                 <tr>
                     <th class="px-6 py-3 uppercase text-center">Acciones</th>
                     <template v-if="columns && columns.length">
-                        <th v-for="c in columns" :key="c.key" class="px-6 py-3 uppercase" scope="col">
+                        <th v-for="c in columns" :key="c.key" class="px-6 py-3 uppercase text-center" scope="col">
                             {{ c.label }}
                         </th>
                     </template>
