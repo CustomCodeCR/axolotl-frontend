@@ -1,9 +1,15 @@
 <script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+
+
 </script>
 
 <template>
-  <main>
-    <TheWelcome />
-  </main>
+    <section>
+      <h1>This could be some sort of dashboard...</h1>
+    </section>
+
+    <section>
+      <p>Just for testing right now</p>
+      
+    </section>
 </template>
