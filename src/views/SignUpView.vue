@@ -1,11 +1,9 @@
-<template>
-    <AppBaseLayout>
-        <section>
-            <h1>Gestión de Productos</h1>
-        </section>
-    </AppBaseLayout>
-</template>
-
-<script setup lang="ts">
-import AppBaseLayout from '@/components/AppBaseLayout.vue';
+<script lang="ts" setup>
+import SignUpForm from '@/components/forms/SignUpForm.vue';
 </script>
+
+<template>
+    <div class="">
+        <SignUpForm />
+    </div>
+</template>

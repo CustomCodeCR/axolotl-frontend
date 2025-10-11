@@ -1,11 +1,8 @@
 <template>
-    <AppBaseLayout>
-        <section>
-            <h1>Login</h1>
-        </section>
-    </AppBaseLayout>
+    <section>
+        <h1>Login</h1>
+    </section>
 </template>
 
 <script setup lang="ts">
-import AppBaseLayout from '@/components/AppBaseLayout.vue';
 </script>

@@ -1,9 +1,15 @@
 <script setup lang="ts">
-import AppBaseLayout from '@/components/AppBaseLayout.vue';
+
+
 </script>
 
 <template>
     <section>
-      <h1>Content goes here!</h1>
+      <h1>This could be some sort of dashboard...</h1>
+    </section>
+
+    <section>
+      <p>Just for testing right now</p>
+      
     </section>
 </template>
